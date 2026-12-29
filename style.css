@@ -1,0 +1,49 @@
+p {
+    color: #000000;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    font-size: 18px;
+}
+h1 {
+    background: linear-gradient(to bottom, #8613d3, #c435b8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+    font-family: 'Gravitas One', serif, sans-serif;
+}
+h2 {
+    background: linear-gradient(to bottom, #8613d3, #c435b8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-align: left;
+    font-family: 'Gravitas One', serif, sans-serif;
+}
+h3 {
+    background: linear-gradient(to bottom, #bd1212, #da701a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-align: left;
+    font-family: 'Gravitas One', serif, sans-serif;
+}
+.contact-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 12px;
+}
+.contact-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(to right,#8613d3, #c435b8);
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+.contact-btn:hover {
+    opacity: 0.85;
+}
